@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bqp0hrxloie2a"]
+
+[ext_resource type="Script" uid="uid://cgsvuvjqrna1y" path="res://personagem.gd" id="1_evvns"]
+[ext_resource type="Texture2D" uid="uid://cbojgdejnrvbj" path="res://Darwinregplisss.webp" id="2_yq54j"]
+
+[node name="Jogo" type="Node2D" unique_id=67776841]
+
+[node name="Fundo" type="ColorRect" parent="." unique_id=2129630042]
+offset_right = 1154.0
+offset_bottom = 648.0
+
+[node name="Personagem" type="CharacterBody2D" parent="." unique_id=107822265]
+script = ExtResource("1_evvns")
+
+[node name="Imagem" type="Sprite2D" parent="Personagem" unique_id=2113063116]
+position = Vector2(124, 530)
+texture = ExtResource("2_yq54j")
